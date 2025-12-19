@@ -58,10 +58,6 @@
     "typescript": "2.8.1",
     "webpack": "^4.46.0"
   },
-  "engines": {
-    "node": ">=18"
-  },
-  "engineStrict": true,
   "overrides": {
     "babel-plugin-lodash": {
       "@babel/types": "~7.20.0"
