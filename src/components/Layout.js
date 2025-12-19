@@ -3,6 +3,7 @@ import Helmet from "react-helmet";
 import "bootstrap/dist/css/bootstrap.min.css";
 import styled from "styled-components";
 import posthog from "posthog-js";
+import { Analytics } from "@vercel/analytics/react";
 
 import Navbar from "../components/Navbar";
 import Footer from "./Footer";
@@ -44,6 +45,7 @@ const TemplateWrapper = ({ children }) => (
     <Navbar class="fixed" />
     <MainContent>{children}</MainContent>
     <Footer />
+    <Analytics />
   </Wrapper>
 );
 
